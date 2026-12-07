@@ -10,6 +10,7 @@ Projetos desenvolvidos durante a graduação para processos seletivos e outras a
 
 - [todoDoDudu](https://github.com/eduardoSantiag0/todoDoDudu) — Projeto desenvolvido como parte do processo seletivo para ingresso na empresa júnior (Cati Junior).
 - [Aventura Solo Framework](https://github.com/eduardoSantiag0/aventura-solo-framework) — Refatoração de um framework desenvolvido originalmente pelo meu professor de Mídias Interativas da UFSCar, com foco na melhoria da estrutura e organização do código.
+- [Reverse Proxy com Load Balancer](https://github.com/eduardoSantiag0/rust-reverse-proxy) — Implementação de um proxy reverso e balanceador de carga em Rust, desenvolvido sem frameworks de rede de alto nível
 
 ## Semestre 1
 - [Construção de Algoritmos e Programação](https://github.com/eduardoSantiag0/Construcao_de_Algoritmos_Programa-ao)
